@@ -1,0 +1,97 @@
+@import "tailwindcss";
+
+:root {
+  --cv-bg: #0b0f14;
+  --cv-surface: #111720;
+  --cv-surface-elevated: #17202d;
+  --cv-border: #243042;
+  --cv-border-strong: #364760;
+  --cv-text: #e6edf3;
+  --cv-text-muted: #93a4b8;
+  --cv-accent: #22d3ee;
+  --cv-accent-text: #67e8f9;
+  --cv-accent-dim: rgba(34, 211, 238, 0.14);
+  --cv-success: #34d399;
+  --cv-success-bg: rgba(16, 185, 129, 0.14);
+  --cv-success-fg: #6ee7b7;
+  --cv-success-border: rgba(16, 185, 129, 0.45);
+  --cv-warning: #fbbf24;
+  --cv-warning-bg: rgba(245, 158, 11, 0.14);
+  --cv-warning-fg: #fcd34d;
+  --cv-warning-border: rgba(245, 158, 11, 0.45);
+  --cv-error: #f87171;
+  --cv-error-bg: rgba(239, 68, 68, 0.15);
+  --cv-error-fg: #fca5a5;
+  --cv-error-border: rgba(239, 68, 68, 0.45);
+  --cv-font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --cv-font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, monospace;
+}
+
+html.light {
+  --cv-bg: #f1f5f9;
+  --cv-surface: #ffffff;
+  --cv-surface-elevated: #e8eef5;
+  --cv-border: #cbd5e1;
+  --cv-border-strong: #94a3b8;
+  --cv-text: #0f172a;
+  --cv-text-muted: #475569;
+  --cv-accent: #0891b2;
+  --cv-accent-text: #0e7490;
+  --cv-accent-dim: rgba(8, 145, 178, 0.12);
+  --cv-success: #047857;
+  --cv-success-bg: #d1fae5;
+  --cv-success-fg: #065f46;
+  --cv-success-border: #6ee7b7;
+  --cv-warning: #b45309;
+  --cv-warning-bg: #fef3c7;
+  --cv-warning-fg: #92400e;
+  --cv-warning-border: #fcd34d;
+  --cv-error: #b91c1c;
+  --cv-error-bg: #fee2e2;
+  --cv-error-fg: #991b1b;
+  --cv-error-border: #fca5a5;
+}
+
+body {
+  font-family: var(--cv-font-sans);
+  background-color: var(--cv-bg);
+  color: var(--cv-text);
+  accent-color: var(--cv-accent);
+  caret-color: var(--cv-accent);
+  margin: 0;
+  overflow-x: hidden;
+}
+
+.font-mono-tech {
+  font-family: var(--cv-font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+:focus-visible {
+  outline: 2px solid var(--cv-accent);
+  outline-offset: 2px;
+}
+
+/* Precision engineering scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--cv-bg);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--cv-border-strong);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--cv-text-muted);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

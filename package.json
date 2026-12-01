@@ -1,0 +1,13 @@
+{
+  "name": "circuitverse",
+  "private": true,
+  "version": "0.1.0",
+  "scripts": {
+    "build:wasm": "cargo build --manifest-path Cargo.toml -p circuit-wasm --target wasm32-unknown-unknown --release && node scripts/copy-wasm.mjs",
+    "dev": "npm --prefix apps/web run dev",
+    "build": "npm run build:wasm && npm --prefix apps/web run build",
+    "test:rust": "cargo test --workspace",
+    "test:web": "npm --prefix apps/web run test",
+    "test:e2e": "npm --prefix apps/web run test:e2e"
+  }
+}

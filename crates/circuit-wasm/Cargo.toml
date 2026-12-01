@@ -1,0 +1,15 @@
+[package]
+name = "circuit-wasm"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+circuit-core = { path = "../circuit-core" }
+circuit-solver = { path = "../circuit-solver" }
+circuit-io = { path = "../circuit-io" }
+serde = { workspace = true }
+serde_json = { workspace = true }
